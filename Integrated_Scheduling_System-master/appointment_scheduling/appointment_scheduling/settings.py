@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-a*f!+lf0#=pz!u-8nwtoubn#kksht4h%#tu-eo8!0nxv24fp**
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['23.97.71.0', 'integrated-scheduling.eastasia.cloudapp.azure.com', '127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['23.97.71.0', 'integrated-scheduling.eastasia.cloudapp.azure.com', '127.0.0.1', 'localhost', 'ay2526-tp-j.coding36.net']
 
 
 # Application definition
@@ -123,6 +123,7 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 # https://docs.djangoproject.com/en/4.2/howto/static-files/
 
 STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 # Media files (user uploads: NRIC photos, resumes, profile photos)
 MEDIA_URL = 'media/'
@@ -143,4 +144,4 @@ LOGIN_REDIRECT_URL = "/"
 
 # Frontend base URL for emails (login links, etc.)
 # Default: localhost:3000 for dev. Set in production, e.g. 'https://yoursite.com'
-FRONTEND_BASE_URL = 'http://localhost:3000'
+FRONTEND_BASE_URL = 'https://ay2526-tp-j.coding36.net'
